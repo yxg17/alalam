@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>لوحة المالك · مستودع العلم للأدوية</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#12305a">
+<link rel="manifest" href="owner.webmanifest">
+<link rel="icon" href="owner-192.png">
+<link rel="apple-touch-icon" href="owner-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@600;800&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+ --weave:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14' viewBox='0 0 28 14'%3E%3Crect width='28' height='14' fill='%230b2142'/%3E%3Crect width='28' height='2' fill='%23a6c93a'/%3E%3Crect y='12' width='28' height='2' fill='%23a6c93a'/%3E%3Cpath d='M14 2 22 7 14 12 6 7Z' fill='%23d8453b'/%3E%3Cpath d='M14 4.5 18 7 14 9.5 10 7Z' fill='%23f2b01e'/%3E%3Cpath d='M0 7 2 5 4 7 2 9ZM28 7 26 5 24 7 26 9Z' fill='%23fff'/%3E%3C/svg%3E");
+ --r:12px;--rs:8px;--bg:#eef2f8;--card:#fff;--tx:#11213a;--mut:#4b5e78;--br:#d3dcea;--ind:#12305a;--ac:#12305a;--acx:#fff;--lime:#a6c93a;--red:#b3261e;--bar:#12305a;--fo:#1c6db0;--sh:0 1px 2px rgba(11,33,66,.07),0 6px 16px rgba(11,33,66,.06);color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0a1626;--card:#11233a;--tx:#e8eef7;--mut:#9fb1c8;--br:#223653;--ac:#a6c93a;--acx:#0b2142;--red:#ff9a92;--bar:#9ccbf7;--fo:#a6c93a;--sh:0 1px 2px #0008;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.55 "Readex Pro","Segoe UI",Tahoma,sans-serif;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+h1,h2{font-family:"Noto Kufi Arabic","Readex Pro",Tahoma,sans-serif;margin:0}
+button,input,select{font:inherit;color:var(--tx);background:var(--card);border:1px solid var(--br);border-radius:var(--rs);padding:9px 12px;min-height:44px}
+button{cursor:pointer}button:hover{border-color:var(--ac)}
+.pri{background:var(--ac);color:var(--acx);border-color:var(--ac);font-weight:600}
+:focus-visible{outline:3px solid var(--fo);outline-offset:2px}
+header{background:var(--ind);color:#fff;padding:18px 16px}
+header .in{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:12px}
+header h1{font-size:20px;font-weight:800}header p{margin:0;font-size:13px;color:#cfe0f5}
+.weave{height:14px;background:var(--weave) repeat-x;background-size:28px 14px;animation:wv 1s cubic-bezier(.16,1,.3,1) both}
+@keyframes wv{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0)}}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+main{max-width:1100px;margin:0 auto;padding:16px 12px 48px;display:grid;gap:16px}
+.card{background:var(--card);border:1px solid var(--br);border-radius:var(--r);padding:16px;box-shadow:var(--sh)}
+.card h2{font-size:17px;font-weight:800;margin-bottom:4px}
+.sub{font-size:13px;color:var(--mut);margin:0 0 10px}
+.conn{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));align-items:end}
+.conn label{display:grid;gap:4px;font-size:14px;color:var(--mut)}
+.conn input,.conn select{width:100%;color:var(--tx)}
+.conn .url,.conn .acts{grid-column:1/-1}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+#msg{min-height:22px;font-size:14px;color:var(--red);margin:8px 0 0}
+#msg.ok{color:var(--mut)}
+dl.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;margin:0}
+dl.kpi div{padding:6px 14px;border-inline-start:1px solid var(--br)}
+dl.kpi div:first-child{border-inline-start:0;padding-inline-start:0}
+dl.kpi dt{font-size:13px;color:var(--mut)}
+dl.kpi dd{margin:0;font:700 24px "Readex Pro",sans-serif}
+dl.kpi dd small{font-size:13px;font-weight:500;color:var(--mut);margin-inline-start:4px}
+.chart{display:flex;align-items:flex-end;gap:3px;height:170px;padding-top:8px;border-bottom:1px solid var(--br)}
+.chart .c{flex:1;min-width:4px;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.chart .b{width:100%;background:var(--bar);border-radius:3px 3px 0 0;min-height:2px;transform-origin:bottom;animation:grow .6s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(var(--i,0)*18ms)}
+@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
+.axis{display:flex;justify-content:space-between;font-size:12px;color:var(--mut);margin-top:4px;direction:ltr}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:8px 6px;text-align:start;border-bottom:1px solid var(--br)}
+th{font-size:12px;color:var(--mut);font-weight:600}
+td.n,th.n{text-align:end;white-space:nowrap}
+td.q{overflow-wrap:anywhere}
+.empty{color:var(--mut);font-size:14px;padding:8px 0;margin:0}
+.opp{border-color:var(--lime)}
+.opp h2::after{content:"فرصة";margin-inline-start:8px;font:600 12px "Readex Pro",sans-serif;background:var(--lime);color:#0b2142;border-radius:999px;padding:2px 10px;vertical-align:middle}
+#out>*{animation:rise .5s cubic-bezier(.16,1,.3,1) both}
+@media (prefers-reduced-motion:reduce){*,::before,::after{animation:none!important}}
+</style>
+</head>
+<body>
+<header><div class="in"><div><h1>لوحة المالك</h1><p>مستودع العلم للأدوية · ما يطلبه ويبحث عنه الزبائن</p></div></div></header>
+<div class="weave" aria-hidden="true"></div>
+<main>
+ <section class="card" aria-labelledby="h-conn">
+  <h2 id="h-conn">الاتصال</h2>
+  <p class="sub">ألصق رابط الـ Web app وكلمة السر (DASH_KEY) التي وضعتها في Apps Script. تُحفظ على هذا الجهاز فقط.</p>
+  <div class="conn">
+   <label class="url">رابط Web app<input id="url" type="url" inputmode="url" dir="ltr" placeholder="https://script.google.com/macros/s/.../exec" autocomplete="off"></label>
+   <label>كلمة السر<input id="key" type="password" dir="ltr" autocomplete="off"></label>
+   <label>المدة<select id="days"><option value="7">آخر 7 أيام</option><option value="30" selected>آخر 30 يوم</option><option value="90">آخر 90 يوم</option></select></label>
+   <div class="acts"><button id="go" class="pri">تحميل</button><button id="demo">بيانات تجريبية</button><button id="forget">نسيان الاتصال</button></div>
+  </div>
+  <p id="msg" role="status"></p>
+ </section>
+ <div id="out" hidden></div>
+</main>
+<script>
+var $=function(i){return document.getElementById(i)};
+function ld(k){try{return localStorage.getItem(k)||''}catch(e){return ''}}
+function sv(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+$('url').value=ld('dash-url')||'https://script.google.com/macros/s/AKfycbx7AjPd1_SHbdxtnC9cjH9uMslXgSqpHjp9te1XLZmd8Gox6FIYGliGjcqzT1feIiip3g/exec';$('key').value=ld('dash-key');
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function money(v){return (Number(v)||0).toFixed(3)}
+function msg(t,ok){$('msg').textContent=t;$('msg').className=ok?'ok':''}
+function card(title,sub,cls){var c=el('section','card'+(cls?' '+cls:''));c.appendChild(el('h2',null,title));if(sub)c.appendChild(el('p','sub',sub));return c}
+function table(cols,rows,emptyTxt){
+ if(!rows.length)return el('p','empty',emptyTxt);
+ var t=el('table'),h=el('thead'),tr=el('tr');
+ cols.forEach(function(c){tr.appendChild(el('th',c.n?'n':'',c.h))});h.appendChild(tr);t.appendChild(h);
+ var b=el('tbody');rows.forEach(function(r){var x=el('tr');cols.forEach(function(c,i){x.appendChild(el('td',(c.n?'n ':'')+(c.q?'q':''),r[i]))});b.appendChild(x)});t.appendChild(b);return t}
+function render(d){
+ var o=$('out');o.innerHTML='';
+ var O=d.orders||{},S=d.searches||{},M=d.missing||{};
+ var kp=card('ملخص آخر '+d.days+' يوم');var dl=el('dl','kpi');
+ [['الطلبات',O.count||0,''],['المبيعات',money(O.total),'د.أ'],['متوسط الطلب',money(O.avg),'د.أ'],['صيدليات نشطة',O.pharmacies||0,''],['عمليات بحث',S.total||0,''],['أصناف طُلبت وهي غير موجودة',M.total||0,'']].forEach(function(k){
+  var x=el('div');x.appendChild(el('dt',null,k[0]));var dd=el('dd',null,String(k[1]));if(k[2])dd.appendChild(el('small',null,k[2]));x.appendChild(dd);dl.appendChild(x)});
+ kp.appendChild(dl);o.appendChild(kp);
+ // chart: revenue per day
+ var cc=card('المبيعات اليومية','ارتفاع العمود = مجموع الطلبات في اليوم (د.أ). مرّر المؤشر على العمود لرؤية التفاصيل.');
+ var days=[],end=new Date();for(var i=d.days-1;i>=0;i--){var dt=new Date(end.getTime()-i*864e5);days.push(dt.toISOString().slice(0,10))}
+ if(days.length>45)days=days.slice(-45);
+ var mx=1;days.forEach(function(k){var v=(O.byDay&&O.byDay[k])?O.byDay[k].t:0;if(v>mx)mx=v});
+ var ch=el('div','chart');ch.setAttribute('role','img');ch.setAttribute('aria-label','مبيعات يومية، الأعلى '+money(mx)+' د.أ');
+ days.forEach(function(k,i){var v=O.byDay&&O.byDay[k],c=el('div','c'),b=el('div','b');b.style.height=Math.max(1,(v?v.t:0)/mx*100)+'%';b.style.setProperty('--i',i);b.title=k+' · '+(v?v.n:0)+' طلب · '+money(v?v.t:0)+' د.أ';c.appendChild(b);ch.appendChild(c)});
+ cc.appendChild(ch);var ax=el('div','axis');ax.appendChild(el('span',null,days[0]));ax.appendChild(el('span',null,days[days.length-1]));cc.appendChild(ax);o.appendChild(cc);
+ var g=el('div','grid');
+ var a=card('الفرصة: بحث بلا نتيجة','كلمات بحث لم يجدها الزبائن في القائمة. فكّر بتوفيرها.','opp');
+ a.appendChild(table([{h:'الكلمة',q:1},{h:'مرات',n:1}],(S.zero||[]).map(function(r){return [r.q,r.z]}),'ما في عمليات بحث فاشلة بعد.'));g.appendChild(a);
+ var m=card('أصناف طلبها الزبائن (غير موجودة)','آخر الطلبات من زر «اطلب الصنف».');
+ m.appendChild(table([{h:'الصنف',q:1},{h:'الصيدلية',q:1},{h:'التاريخ',n:1}],(M.recent||[]).map(function(r){return [r.q,r.n,r.d]}),'ما في طلبات أصناف بعد.'));g.appendChild(m);
+ var it=card('أكثر الأصناف طلباً','عدد الطلبات التي تحتوي الصنف وإجمالي الكمية.');
+ it.appendChild(table([{h:'الصنف',q:1},{h:'طلبات',n:1},{h:'الكمية',n:1}],(O.topItems||[]).map(function(r){return [r.k,r.n,r.q]}),'ما في طلبات بعد.'));g.appendChild(it);
+ var sr=card('أكثر ما يبحثون عنه','أكثر الكلمات بحثاً، وكم مرة لم تعطِ نتيجة.');
+ sr.appendChild(table([{h:'الكلمة',q:1},{h:'مرات',n:1},{h:'بلا نتيجة',n:1}],(S.top||[]).map(function(r){return [r.q,r.n,r.z]}),'ما في عمليات بحث مسجّلة بعد.'));g.appendChild(sr);
+ var ph=card('أفضل الصيدليات','حسب مجموع الطلبات.');
+ ph.appendChild(table([{h:'الصيدلية',q:1},{h:'طلبات',n:1},{h:'المجموع (د.أ)',n:1}],(O.topPharmacies||[]).map(function(r){return [r.k,r.n,money(r.t)]}),'ما في طلبات بعد.'));g.appendChild(ph);
+ o.appendChild(g);o.hidden=false}
+function demo(){
+ var by={},end=Date.now(),i,seed=7;function rnd(){seed=(seed*9301+49297)%233280;return seed/233280}
+ var O={count:0,total:0,byDay:by};
+ for(i=29;i>=0;i--){var k=new Date(end-i*864e5).toISOString().slice(0,10),n=Math.floor(rnd()*6)+(i%7===5?0:1),t=0;for(var j=0;j<n;j++)t+=40+rnd()*260;by[k]={n:n,t:t};O.count+=n;O.total+=t}
+ O.avg=O.total/O.count;O.pharmacies=18;
+ O.topPharmacies=[['صيدلية الشفاء',14,1820.5],['صيدلية النهضة',11,1342.2],['صيدلية الرابية',9,980.75],['صيدلية الأمل',7,640.1]].map(function(r){return{k:r[0],n:r[1],t:r[2]}});
+ O.topItems=[['Ace Press 10 MG 30 TAB',21,64],['Acti Flu Syrup 100 ML',17,52],['Active Iron 25 MG',12,30],['Acne Mafee Cream 30 G',9,24]].map(function(r){return{k:r[0],n:r[1],q:r[2]}});
+ render({days:30,orders:O,searches:{total:412,top:[{q:'panadol',n:44,z:0},{q:'اسبرين',n:31,z:31},{q:'vitamin d',n:22,z:3},{q:'amoxil',n:15,z:15}],zero:[{q:'اسبرين',z:31},{q:'amoxil',z:15},{q:'ventolin',z:9},{q:'سيتال',z:6}]},missing:{total:12,top:[],recent:[{d:'2026-12-20',n:'صيدلية الشفاء',q:'ventolin evohaler'},{d:'2026-12-19',n:'صيدلية الأمل',q:'amoxil 500'},{d:'2026-12-18',n:'صيدلية النهضة',q:'cetal syrup'}]}});
+ msg('هذه بيانات تجريبية للعرض فقط، وليست من طلباتك الحقيقية.',true)}
+$('demo').onclick=demo;
+$('forget').onclick=function(){sv('dash-url','');sv('dash-key','');$('url').value='';$('key').value='';$('out').hidden=true;msg('تم نسيان الاتصال على هذا الجهاز.',true)};
+$('go').onclick=function(){var u=$('url').value.trim(),k=$('key').value;
+ if(!/^https:\/\/script\.google(usercontent)?\.com\//.test(u)){msg('الرابط لازم يكون رابط Web app من Google Apps Script (يبدأ بـ https://script.google.com).');return}
+ if(!k){msg('اكتب كلمة السر.');return}
+ sv('dash-url',u);sv('dash-key',k);msg('جارٍ التحميل...',true);
+ fetch(u+(u.indexOf('?')>-1?'&':'?')+'key='+encodeURIComponent(k)+'&days='+encodeURIComponent($('days').value)).then(function(r){return r.json()}).then(function(d){
+  if(d.error){msg(d.error==='unauthorized'?'كلمة السر غير صحيحة.':'خطأ: '+d.error);return}
+  msg('تم التحميل ✓',true);render(d)}).catch(function(){msg('تعذّر الاتصال. تأكد من الرابط ومن أن الـ Web app منشور لـ Anyone.')})};
+if(ld('dash-key'))$('go').click();
+if('serviceWorker' in navigator)navigator.serviceWorker.register('owner-sw.js',{scope:'./owner'}).catch(function(){});
+</script>
+</body>
+</html>
